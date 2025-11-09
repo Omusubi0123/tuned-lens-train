@@ -1,0 +1,9 @@
+[project]
+name = "tuned-lens-train"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "tuned-lens>=0.2.0",
+]
